@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Строки дизайн-системы из новой версии родственного порта (экран статистики, «Открывать игру напрямую»). -->
+<resources>
+    <!-- Экран статистики (StatsScreen) -->
+    <string name="ds_stats_title">Статистика</string>
+    <string name="ds_stats_copy">Копировать отчёт</string>
+    <string name="ds_stats_share">Поделиться</string>
+    <string name="ds_stats_save">Сохранить .zip</string>
+    <string name="ds_stats_report">Сообщить о проблеме</string>
+    <string name="ds_stats_none">данных пока нет</string>
+    <string name="ds_stats_session">Последний сеанс</string>
+    <string name="ds_stats_empty">Сыграйте одну игровую сессию: показатели берутся непосредственно из журнала кадров игры.</string>
+    <string name="ds_stats_avg">Средний FPS</string>
+    <string name="ds_stats_low">Худший 1%</string>
+    <string name="ds_stats_worst">Худший показатель</string>
+    <string name="ds_stats_gpu">Время кадра GPU</string>
+    <string name="ds_stats_scale">Масштаб рендеринга</string>
+    <string name="ds_stats_graph_note">%1$d измерений, одно каждые 2 с (зелёный: в норме, жёлтый: немного ниже нормы, красный: значительно ниже нормы)</string>
+    <string name="ds_stats_history">Недавние сеансы</string>
+    <string name="ds_stats_total">За всё время</string>
+    <string name="ds_stats_playtime">Время игры</string>
+    <string name="ds_stats_sessions">Сеансы</string>
+    <string name="ds_stats_device">Это устройство</string>
+    <string name="ds_stats_note">Данные берутся непосредственно из журнала кадров игры: ничего не оценивается приблизительно. Худший 1% — это самые медленные кадры каждого измерения.</string>
+    <string name="ds_dev_model">Телефон</string>
+    <string name="ds_dev_android">Android</string>
+    <string name="ds_dev_soc">Процессор</string>
+    <string name="ds_dev_gpu">GPU</string>
+    <string name="ds_dev_driver">Драйвер</string>
+    <string name="ds_dev_ram">Память</string>
+    <string name="ds_dev_battery">Батарея</string>
+    <string name="ds_dev_gpu_unknown">будет известно после первого сеанса</string>
+
+    <!-- Прямой запуск игры -->
+    <string name="ds_autostart_failed">В прошлый раз игра закрылась во время запуска, поэтому вместо неё открылся главный экран. Функция «Открывать игру напрямую» по-прежнему включена (Параметры, О приложении).</string>
+</resources>

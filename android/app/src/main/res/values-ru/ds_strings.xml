@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Строки самой дизайн-системы (префикс ds_): здесь нет текста игры. -->
+<resources>
+    <string name="ds_on">Включено</string>
+    <string name="ds_off">Выключено</string>
+    <string name="ds_choose">Выбрать</string>
+    <string name="ds_badge_restart">перезапуск</string>
+    <string name="ds_badge_experimental">ЭКСПЕРИМЕНТАЛЬНО</string>
+    <string name="ds_restart_banner">Перезапустите игру, чтобы применить изменения</string>
+    <string name="ds_back">НАЗАД</string>
+    <string name="ds_reset_title">Восстановить настройки по умолчанию</string>
+    <string name="ds_reset_message">Вернуть все параметры вкладки %1$s к значениям по умолчанию?</string>
+    <string name="ds_say_reset">Настройки по умолчанию восстановлены</string>
+    <string name="ds_hint_select">Выбрать</string>
+    <string name="ds_hint_back">Назад</string>
+    <string name="ds_details">Подробнее</string>
+    <string name="ds_close">Закрыть</string>
+    <string name="ds_copy">Копировать</string>
+    <string name="ds_cap_restore">Восстановить</string>
+    <string name="ds_cap_view">Просмотр</string>
+    <string name="ds_cap_edit">Изменить</string>
+    <string name="ds_cap_save">Сохранить</string>
+    <string name="ds_cap_share">Поделиться</string>
+    <string name="ds_cap_delete">Удалить</string>
+    <string name="ds_cap_clear">Очистить</string>
+    <string name="ds_cap_choose">Выбрать</string>
+    <string name="ds_cap_open">Открыть</string>
+    <string name="ds_cap_import">Импортировать</string>
+</resources>

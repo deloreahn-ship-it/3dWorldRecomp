@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="menu_paused">Пауза</string>
+    <string name="menu_brand">Super Mario 3D World</string>
+
+    <string name="menu_continue">Продолжить</string>
+    <string name="menu_options">Настройки</string>
+
+    <string name="menu_touch_show">Показать сенсорные кнопки</string>
+    <string name="menu_touch_hide">Скрыть сенсорные кнопки</string>
+    <string name="menu_editor">Настроить сенсорные кнопки</string>
+    <string name="touch_done">Готово</string>
+    <string name="touch_reset">Сбросить расположение</string>
+    <string name="touch_drag_hint">Перетащите группу кнопок, чтобы переместить её</string>
+
+    <string name="opt_editor">Расположение кнопок</string>
+    <string name="opt_editor_sub">Открывает редактор поверх игры. Перетаскивайте группы кнопок.</string>
+
+    <string name="opt_tvtouch">Касание изображения игры</string>
+    <string name="opt_tvtouch_sub">Нажимайте прямо на экран, как на экране GamePad: переключатели, враги и кнопки, которые запрашивает игра. Работает только тогда, когда игра использует сенсорное управление.</string>
+
+    <string name="opt_rumble">Вибрация</string>
+    <string name="opt_rumble_sub">Телефон вибрирует, когда игра вызывает вибрацию GamePad. Если подключён контроллер, вибрирует он.</string>
+
+    <string name="opt_gyro">Гироскоп</string>
+    <string name="opt_gyro_sub">Использует датчик движения телефона, как в GamePad. Super Mario 3D World почти не использует его, поэтому оставьте выключенным, если игра не попросит обратного.</string>
+
+    <string name="opt_mic">Дуть (микрофон GamePad)</string>
+    <string name="opt_mic_sub">Уровни и объекты, на которые нужно дуть: одуванчики, кусты, Тоады и воздушные лифты. Микрофон: дуйте в микрофон телефона (потребуется разрешение; речь и шум фильтруются). Кнопка: экранная кнопка для дуновения.</string>
+
+    <string name="mic_off">Выключено</string>
+    <string name="mic_mic">Микрофон</string>
+    <string name="mic_button">Кнопка</string>
+
+    <string name="opt_mic_sens">Чувствительность дуновения</string>
+    <string name="opt_mic_sens_sub">Увеличьте значение, если игра не реагирует на дуновение. Уменьшите, если игра реагирует на посторонние шумы.</string>
+
+    <string name="mic_denied">Нет разрешения на использование микрофона: дуновение отключено. Выберите режим «Кнопка» или разрешите доступ в настройках Android.</string>
+
+    <string name="opt_touch_size">Размер кнопок</string>
+    <string name="opt_touch_size_sub">Применяется сразу.</string>
+
+    <string name="opt_touch_opacity">Прозрачность кнопок</string>
+    <string name="opt_touch_opacity_sub">При меньшей прозрачности игра лучше видна за кнопками.</string>
+
+    <string name="menu_restart">Перезапустить для применения</string>
+    <string name="menu_exit">Выйти из игры</string>
+    <string name="hint_continue">продолжить</string>
+
+    <string name="pause_shadows">Тени: %1$s</string>
+    <string name="pause_res">Разрешение %1$s</string>
+    <string name="version_line">Версия %1$s</string>
+
+    <string name="tab_video">Графика</string>
+    <string name="tab_video_sub">Качество изображения и производительность</string>
+
+    <string name="tab_screen">Экран</string>
+    <string name="tab_screen_sub">Экран GamePad, масштабирование и синхронизация</string>
+
+    <string name="tab_audio">Звук</string>
+    <string name="tab_audio_sub">Громкость игры</string>
+
+    <string name="tab_controls">Управление</string>
+    <string name="tab_controls_sub">Сенсорное управление, вибрация, гироскоп и дуновение</string>
+
+    <string name="tab_about">Язык и информация</string>
+    <string name="tab_about_sub">Язык игры и сведения о приложении</string>
+
+    <string name="opt_quality">Профиль</string>
+    <string name="opt_quality_sub">Одно нажатие изменяет параметры ниже. При изменении любого из них профиль станет пользовательским.</string>
+
+    <string name="opt_res">Внутреннее разрешение</string>
+    <string name="opt_res_sub">Меньшее разрешение снижает нагрузку на GPU. 1× — разрешение консоли (1280x720); 0,25× подходит для самых слабых устройств.</string>
+
+    <string name="opt_frameskip">Снижать частоту до 30 при замедлении</string>
+    <string name="opt_frameskip_sub">Работает при 60 и 120 кадрах в секунду. Если телефон не справляется с 60 кадрами, игра замедляется. В автоматическом режиме приложение пропускает каждый второй кадр, как при 30 FPS, только пока это необходимо. При 30 FPS настройка ничего не меняет.</string>
+
+    <string name="fs_off">Выключено</string>
+    <string name="fs_auto">Автоматически</string>
+    <string name="fs_on">Всегда</string>
+
+    <string name="opt_rate">Частота кадров</string>
+    <string name="opt_rate_sub">30 FPS сохраняет нормальную скорость игры (логика работает на 60), но отображает каждый второй кадр: меньше нагрев и расход батареи на слабых телефонах. 120 FPS отображает промежуточные кадры (требуется экран 120 Гц, увеличивается нагрузка на процессор и расход батареи).</string>
+
+    <string name="rate_30">30 (полная скорость)</string>
+
+    <string name="opt_autores">Автоматическое разрешение</string>
+    <string name="opt_autores_sub">Снижает внутреннее разрешение, когда GPU не справляется с выбранной частотой кадров. Указанное выше разрешение является максимальным.</string>
+
+    <string name="ar_off">Выключено</string>
+    <string name="ar_30">Поддерживать 30</string>
+    <string name="ar_60">Поддерживать 60</string>
+    <string name="ar_120">Поддерживать 120</string>
+
+    <string name="opt_shadows">Отбрасываемые тени</string>
+    <string name="opt_shadows_sub">Самый заметный прирост производительности на слабых устройствах: примерно треть всех операций отрисовки уровня.</string>
+
+    <string name="opt_rt_mips">Детализация размытых эффектов</string>
+    <string name="opt_rt_mips_sub">Отключение снижает нагрузку на GPU, но свечение и размытие становятся немного грубее.</string>
+
+    <string name="opt_aniso">Чёткость удалённых текстур</string>
+    <string name="opt_aniso_sub">Анизотропная фильтрация 16×.</string>
+
+    <string name="opt_fxaa">Сглаживание краёв</string>
+    <string name="opt_fxaa_sub">FXAA применяется к итоговому изображению.</string>
+
+    <string name="opt_drc">Экран GamePad</string>
+    <string name="opt_drc_sub">При отключении игра вообще не отрисовывает этот экран, снижая нагрузку на устройство.</string>
+
+    <string name="opt_filter">Масштабирование изображения</string>
+    <string name="opt_filter_sub">Способ подгонки изображения игры под экран телефона.</string>
+
+    <string name="opt_present">Синхронизация с экраном</string>
+    <string name="opt_present_sub">Режим низкой задержки быстрее реагирует на действия и предотвращает разрывы изображения.</string>
+
+    <string name="opt_fps">Показывать FPS</string>
+    <string name="opt_fps_sub">Счётчик кадров в углу экрана.</string>
+
+    <string name="opt_volume">Общая громкость</string>
+    <string name="opt_volume_sub">Применяется сразу.</string>
+
+    <string name="opt_touch">Сенсорные кнопки</string>
+    <string name="opt_touch_sub">Белые кнопки с обозначениями GamePad. Автоматически скрываются при подключении контроллера.</string>
+
+    <string name="opt_lang">Язык игры</string>
+    <string name="opt_lang_sub">Язык текстов в игре. Русский язык может быть недоступен в некоторых версиях.</string>
+
+    <string name="opt_version">Версия</string>
+    <string name="opt_version_sub">Нативный порт, статическая перекомпиляция</string>
+
+    <string name="opt_reset">Сбросить настройки</string>
+    <string name="opt_reset_sub">Возвращает параметры этой вкладки к значениям по умолчанию.</string>
+
+    <string name="custom">Пользовательский</string>
+
+    <string name="q_potato">Минимум</string>
+    <string name="q_balanced">Сбалансированный</string>
+    <string name="q_quality">Качество</string>
+
+    <string name="q_potato_sub">640x360</string>
+    <string name="q_balanced_sub">960x540</string>
+    <string name="q_quality_sub">1280x720</string>
+
+    <string name="drc_off">Выключено</string>
+    <string name="drc_pip">Миниатюра</string>
+    <string name="drc_auto">В меню</string>
+
+    <string name="f_smooth">Плавное</string>
+    <string name="f_sharp">Чёткое</string>
+    <string name="f_integer">Целочисленное</string>
+
+    <string name="p_vsync">VSync</string>
+    <string name="p_mailbox">Низкая задержка</string>
+
+    <string name="opt_diag">Экспорт диагностики</string>
+    <string name="opt_diag_sub">ZIP-архив с журналами, сведениями об устройстве и настройками для отправки сообщения об ошибке</string>
+
+    <string name="diag_building">Подготовка диагностики…</string>
+    <string name="diag_title">Диагностика готова</string>
+    <string name="diag_message">%1$s (%2$s). Поделитесь файлом или сохраните его, чтобы сообщить о проблеме. Файлы игры и сохранения не включены.</string>
+    <string name="diag_share">Поделиться</string>
+    <string name="diag_save">Сохранить в…</string>
+    <string name="diag_saved">Диагностика сохранена</string>
+    <string name="diag_failed">Не удалось создать диагностический файл: %1$s</string>
+
+</resources>

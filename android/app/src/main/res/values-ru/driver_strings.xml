@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Настройки графического драйвера Super Mario 3D World -->
+<resources>
+    <string name="tab_driver">Драйвер</string>
+    <string name="tab_driver_sub">Драйвер GPU: загруженный или импортированный Turnip</string>
+    <string name="opt_driver">Графический драйвер</string>
+    <string name="opt_driver_sub">Системный драйвер телефона или загруженный либо импортированный Turnip. Изменения вступят в силу при следующем запуске игры.</string>
+    <string name="opt_driver_download">Скачать драйвер</string>
+    <string name="opt_driver_download_sub">Сборки Turnip из открытых репозиториев GitHub. Перед сохранением они проходят проверку.</string>
+    <string name="opt_driver_import">Импортировать драйвер (.zip)</string>
+    <string name="opt_driver_import_sub">Пакет в формате AdrenoTools (meta.json и файл .so). Он запускается вместе с игрой — импортируйте только те файлы, которым доверяете.</string>
+    <string name="opt_driver_delete">Удалить драйвер</string>
+    <string name="opt_driver_delete_sub">Удаляет установленный драйвер и его кэш графических конвейеров.</string>
+    <string name="opt_gpu">GPU</string>
+    <string name="opt_gpu_sub">Если после установки нового драйвера игра сразу закрывается при запуске, системный драйвер будет восстановлен автоматически.</string>
+    <string name="cap_download">Скачать</string>
+    <string name="driver_system">Системный</string>
+    <string name="why_no_driver_support">Пользовательские драйверы (Turnip) работают только с графическими процессорами Adreno (телефоны на базе Qualcomm).</string>
+    <string name="why_no_driver_imported">Драйверы ещё не установлены. Используйте «Скачать драйвер» или «Импортировать драйвер».</string>
+    <string name="say_driver_imported">%1$s установлен и выбран. Перезапустите игру, чтобы начать его использовать.</string>
+    <string name="confirm_driver_delete">Удалить драйвер %1$s?</string>
+    <string name="driver_delete_running">Сейчас игра использует %1$s. Выберите системный драйвер, перезапустите игру и только после этого удалите его.</string>
+    <string name="busy_driver">Проверка и установка драйвера…</string>
+    <string name="driver_err_open">Не удалось открыть выбранный файл.</string>
+    <string name="driver_err_big">Файл слишком большой, чтобы быть драйвером.</string>
+    <string name="driver_err_format">Это не ZIP-архив драйвера в поддерживаемом приложением формате.</string>
+    <string name="driver_err_nometa">В ZIP-архиве отсутствует meta.json. Это не пакет драйвера в формате AdrenoTools.</string>
+    <string name="driver_err_meta">Файл meta.json в пакете содержит недопустимые данные: %1$s</string>
+    <string name="driver_err_nolib">В ZIP-архиве отсутствует %1$s — библиотека, указанная в meta.json.</string>
+    <string name="driver_err_arch">%1$s не является библиотекой для архитектуры arm64.</string>
+    <string name="catalog_title">Скачать драйвер</string>
+    <string name="catalog_where">Где искать драйверы?</string>
+    <string name="catalog_asking">Проверка релизов на GitHub…</string>
+    <string name="catalog_empty">В последних релизах нет пакетов .zip или .adpkg.</string>
+    <string name="catalog_pick">✓ — в релизе указан контрольный хеш, который проверяется после загрузки. Выберите пакет для загрузки и установки.</string>
+    <string name="catalog_downloading">Загрузка</string>
+    <string name="catalog_failed">Не удалось установить</string>
+    <string name="catalog_installed">Установлено</string>
+    <string name="catalog_note_purple">Turnip для Adreno</string>
+    <string name="catalog_note_weab">Автоматические сборки Turnip из Mesa</string>
+    <string name="catalog_note_white">Turnip в формате AdrenoTools</string>
+    <string name="catalog_note_kimchi">Пакеты Turnip и Qualcomm</string>
+    <string name="catalog_err_limit">GitHub ограничил количество запросов. Попробуйте немного позже.</string>
+    <string name="catalog_err_http">GitHub вернул ошибку.</string>
+    <string name="catalog_err_offline">Нет подключения к GitHub.</string>
+    <string name="catalog_err_checksum">Контрольный хеш загруженного файла не совпадает. Файл отклонён.</string>
+    <string name="catalog_err_format">Это неподдерживаемый приложением пакет драйвера или его размер превышает 200 МБ.</string>
+</resources>

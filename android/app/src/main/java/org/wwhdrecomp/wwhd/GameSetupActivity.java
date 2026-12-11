@@ -1,3 +1,4 @@
+
 package org.wwhdrecomp.wwhd;
 
 import android.app.Activity;
@@ -27,18 +28,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
 
-/**
- * The app's icon (launcher activity): the home in the ds design system (Mario theme), the Diablo III port's
- * split layout (LauncherActivity there): the game's logo on the left with the subtitle and the state card, the
- * menu in a column on the right, the player's key art behind (assets/launcher, local and git-ignored) under the
- * shade. "Jogar" starts the game (WwhdActivity); "Saves" exports or imports the save (ExportSaveActivity,
- * ImportSaveActivity); "Importar jogo" picks the player's dump
- * with the system file picker, a .wux/.wud plus the keys.txt (Cemu's key list), or a Cemu .wua; the import runs
- * in GameImportService (progress here and in a notification; it goes on in the background) and the game starts
- * when it is done. Runs in the ":import" process, apart from the game's.
- */
 public class GameSetupActivity extends Activity {
-    /** Set by the in-game menu (Options, Idioma e sobre, Reimportar jogo): show this screen even with a game. */
     static final String EXTRA_REIMPORT = "reimport";
     private static final int PICK_IMAGE = 1, PICK_KEYS = 2;
     private static final String[] ITEMS = {"play", "import", "saves", "help", "quit"};
@@ -50,7 +40,7 @@ public class GameSetupActivity extends Activity {
     private Uri image;
     private String imageName = "";
     private int lastStick;
-    private boolean started;  // the game was started: nothing more from here
+    private boolean started;
     private final GameImportService.Listener listener = this::render;
 
     @Override
@@ -60,7 +50,6 @@ public class GameSetupActivity extends Activity {
             startGame();
             return;
         }
-        if (portuguese()) return;  // recreated in Portuguese
         android.content.SharedPreferences pick = getSharedPreferences("import_pick", MODE_PRIVATE);
         String saved = savedInstanceState != null ? savedInstanceState.getString("image") : pick.getString("image", null);
         if (saved != null) {
@@ -72,7 +61,7 @@ public class GameSetupActivity extends Activity {
         FrameLayout root = new FrameLayout(this);
         root.setBackgroundColor(ui.theme.bg);
         background = new LauncherBackground(this, ui);
-        background.addTo(root, true);  // the key art and its shade fill the whole window
+        background.addTo(root, true);
         FrameLayout stage = ui.stage(root);
         HomeSpec spec = new HomeSpec();
         spec.title = getString(R.string.menu_brand);
@@ -106,7 +95,7 @@ public class GameSetupActivity extends Activity {
         }
         screen.select(M3dwGame.ready(this) ? 0 : 1);
         if (checkSelfPermission(android.Manifest.permission.POST_NOTIFICATIONS) != android.content.pm.PackageManager.PERMISSION_GRANTED)
-            requestPermissions(new String[] {android.Manifest.permission.POST_NOTIFICATIONS}, 0);  // the import's progress
+            requestPermissions(new String[] {android.Manifest.permission.POST_NOTIFICATIONS}, 0);
     }
 
     @Override protected void onSaveInstanceState(Bundle out) {
@@ -132,19 +121,6 @@ public class GameSetupActivity extends Activity {
         super.onDestroy();
     }
 
-    /**
-     * The app speaks Portuguese, the game's language here, also on a phone set to another language: the app's own
-     * locale (Android 13+), which the system's texts in the dialogs (Cancelar, OK) follow too. True when the
-     * activity is about to be recreated for it.
-     */
-    private boolean portuguese() {
-        if (android.os.Build.VERSION.SDK_INT < 33) return false;
-        android.app.LocaleManager lm = getSystemService(android.app.LocaleManager.class);
-        if (lm == null || !lm.getApplicationLocales().isEmpty()) return false;
-        lm.setApplicationLocales(new android.os.LocaleList(Locale.forLanguageTag("pt-BR")));
-        return !getResources().getConfiguration().getLocales().get(0).getLanguage().equals("pt");
-    }
-
     private void startGame() {
         if (started) return;
         started = true;
@@ -152,8 +128,6 @@ public class GameSetupActivity extends Activity {
         finish();
         overridePendingTransition(0, 0);
     }
-
-    // ---- the state: busy > interrupted > missing > ready ----
 
     private void render(GameImportService.Status s) {
         if (screen == null || started) return;
@@ -199,8 +173,6 @@ public class GameSetupActivity extends Activity {
         return String.format(Locale.ROOT, "%.2f / %.2f GB · %d%%", s.done / 1e9, s.total / 1e9, Math.round(s.fraction() * 100));
     }
 
-    // ---- the menu ----
-
     private void activate(int index) {
         switch (ITEMS[index]) {
             case "play":
@@ -218,7 +190,6 @@ public class GameSetupActivity extends Activity {
 
     private boolean busy() { return GameImportService.status().state == GameImportService.State.RUNNING; }
 
-    /** The card's button: resume an interrupted import, else start one. */
     private void primary() {
         if (GameImportService.pending(this) && !busy()) GameImportService.resume(this);
         else askImport();
@@ -230,7 +201,7 @@ public class GameSetupActivity extends Activity {
                     getString(R.string.import_cancel), () -> GameImportService.cancel(this));
             return;
         }
-        if (GameImportService.pending(this)) {  // a new pick replaces the interrupted one
+        if (GameImportService.pending(this)) {
             GameImportService.forget(this);
             M3dwGame.deleteTree(M3dwGame.stagingDir(this));
         }
@@ -258,7 +229,6 @@ public class GameSetupActivity extends Activity {
         if (request == PICK_IMAGE && data.getData() != null) {
             image = keep(data.getData());
             imageName = displayName(image);
-            // the system may kill this process while the keys.txt picker is open: keep the .wux for onCreate
             getSharedPreferences("import_pick", MODE_PRIVATE).edit().putString("image", image.toString())
                     .putString("imageName", imageName).apply();
             String low = imageName.toLowerCase(Locale.ROOT);
@@ -284,12 +254,10 @@ public class GameSetupActivity extends Activity {
         }
     }
 
-    /** Keeps read access across restarts of the app (an interrupted import resumes with the same files). */
     private Uri keep(Uri uri) {
         try {
             getContentResolver().takePersistableUriPermission(uri, Intent.FLAG_GRANT_READ_URI_PERMISSION);
         } catch (SecurityException ignored) {
-            // a provider without persistable grants: fine while the app runs
         }
         return uri;
     }
@@ -298,13 +266,11 @@ public class GameSetupActivity extends Activity {
         try (Cursor c = getContentResolver().query(uri, new String[] {OpenableColumns.DISPLAY_NAME}, null, null, null)) {
             if (c != null && c.moveToFirst() && !c.isNull(0)) return c.getString(0);
         } catch (RuntimeException ignored) {
-            // fall back to the URI's last part
         }
         String s = uri.getLastPathSegment();
         return s == null ? "" : s;
     }
 
-    /** Export (a zip in Downloads, then the share sheet) or import (a zip from Export or the PC version's save/). */
     private void askSaves() {
         if (busy()) { say(getString(R.string.first_busy)); return; }
         boolean has = SaveFiles.hasSave(this);
@@ -329,8 +295,6 @@ public class GameSetupActivity extends Activity {
         toast.setAlpha(1);
         toast.animate().alpha(0).setStartDelay(1800).setDuration(300).start();
     }
-
-    // ---- pads and keys ----
 
     @Override
     public boolean onKeyDown(int keyCode, KeyEvent event) {
